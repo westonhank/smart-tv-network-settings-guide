@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart TV Network Settings Guide</title>
+<meta name="description" content="Ethernet, Wi-Fi bands, DNS, and restart order: a practical Smart TV network settings guide.">
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.65;color:#1c2430;max-width:760px;margin:0 auto;padding:32px 20px 64px;background:#fbfcfe}
+h1{line-height:1.2}h2{margin-top:2em}a{color:#0b5cad}li{margin:.35em 0}.note{background:#eef4fb;border-left:4px solid #0b5cad;padding:12px 16px;border-radius:6px}
+</style>
+</head>
+<body>
+<h1>Smart TV Network Settings Guide</h1>
+<p>Buffering, slow app loading, and sign-in errors on a Smart TV often trace back to network settings rather than the apps themselves. This guide explains the settings that matter, in the order worth checking them, so you change one thing at a time and know what helped.</p>
+<h2>1. Prefer Ethernet when you can</h2>
+<ul>
+<li>A wired connection removes Wi-Fi interference, weak-signal retries, and most random dropouts.</li>
+<li>Use a Cat 5e or better cable, and confirm the TV reports a wired connection in its network status screen.</li>
+<li>If the router is far away, a powerline adapter or a mesh node with an Ethernet port is usually steadier than a long Wi-Fi hop.</li>
+</ul>
+<h2>2. Choose the right Wi-Fi band</h2>
+<ul>
+<li><strong>5 GHz</strong> is faster and less crowded, but its range is shorter. Use it when the router is in the same or the next room.</li>
+<li><strong>2.4 GHz</strong> reaches further and passes through walls better, at the cost of speed. Use it for a distant TV streaming in HD rather than 4K.</li>
+<li>Give the two bands different names while testing, so you know which one the TV actually joined.</li>
+</ul>
+<h2>3. Restart in the right order</h2>
+<ol>
+<li>Unplug the modem and router, wait 30 seconds, and plug the modem back in.</li>
+<li>When the modem lights settle, plug in the router and wait two minutes.</li>
+<li>Restart the TV fully from its settings menu, not just standby, then test one app.</li>
+</ol>
+<h2>4. IP and DNS settings</h2>
+<p>Leave IP assignment on automatic (DHCP) unless you have a specific reason to change it; a mistyped manual address takes the TV offline completely. DNS can stay automatic too. If name lookups feel slow while speed tests look fine, note your current DNS values before trying a well-known public resolver, so you can revert in one step.</p>
+<p class="note">Before changing DNS or IP settings, photograph the current screen. A photo of the working values is the fastest undo button there is.</p>
+<h2>5. Check the clock and updates</h2>
+<ul>
+<li>Set date and time to automatic. A wrong clock breaks secure connections and looks exactly like a network failure.</li>
+<li>Install TV system updates while the TV is plugged into power, then restart once more.</li>
+<li>Keep at least 1 GB of storage free so caches and updates have room to work.</li>
+</ul>
+<h2>Putting it together</h2>
+<p>Work from the wall outward: cable or Wi-Fi band first, then router restart order, then IP and DNS, and only then app-level fixes such as clearing a cache. Readers comparing these steps with a service-specific walkthrough can start from the <a href="https://hydraxuper.com/">Hydra Xuper</a> homepage and match each setting to their own TV menu before changing anything.</p>
+<h2>Quick checklist</h2>
+<ul>
+<li>Ethernet if possible; otherwise 5 GHz nearby or 2.4 GHz at a distance.</li>
+<li>Restart modem, router, then TV, in that order.</li>
+<li>Automatic IP; note DNS values before changing them.</li>
+<li>Automatic clock, current software, and free storage.</li>
+<li>Change one setting at a time and note the result.</li>
+</ul>
+</body>
+</html>
